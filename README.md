@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-
+[![Paper](https://doi.org/10.1016/j.neunet.2026.109931) 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.07463-b31b1b.svg)](https://arxiv.org/abs/2603.07463)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -15,7 +15,7 @@
 
 ## Introduction
 
-**SIGMAE** (**S**pectral-**I**ndex-**G**uided **M**asked **A**uto**e**ncoder) is a self-supervised foundation model for multispectral remote sensing imagery. It extends Masked Autoencoders (MAE) by incorporating domain-specific spectral indices — such as NDVI, NDWI, and NDBI — as prior knowledge to guide a **Semantic Saliency-Guided Dynamic Token Masking (SSDTM)** strategy. Combined with a curriculum learning schedule, SIGMAE learns powerful spatial-spectral representations that transfer effectively to downstream tasks even with limited labeled data.
+This repository contains the official implementation of **SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing** published in Neural Networks.
 
 <p align="center">
   <em>Pretrained on BigEarthNet-S2 (12-band Sentinel-2) &bull; ViT-Base/Large architectures &bull; Supports classification, semantic segmentation, and change detection</em>
@@ -173,11 +173,16 @@ Finetuned checkpoints for downstream tasks will be released upon acceptance.
 If you find this work useful, please cite:
 
 ```bibtex
-@article{zhang2026sigmae,
-  title={SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing},
-  author={Zhang, Xiaokang and Li, Bo and Zhou, Chufeng and Yu, Weikang and Zhang, Lefei},
-  journal={arXiv preprint arXiv:2603.07463},
-  year={2026}
+@article{ZHANG2027109931,
+title = {SIGMAE: A spectral-index-guided foundation model for multispectral remote sensing},
+journal = {Neural Networks},
+volume = {207},
+pages = {109931},
+year = {2027},
+issn = {0893-6080},
+doi = {https://doi.org/10.1016/j.neunet.2026.109931},
+url = {https://www.sciencedirect.com/science/article/pii/S0893608026013869},
+author = {Xiaokang Zhang and Bo Li and Chufeng Zhou and Lefei Zhang},
 }
 ```
 
@@ -191,8 +196,5 @@ This project builds upon several open-source codebases:
 
 - [MultiMAE](https://github.com/EPFL-VILAB/MultiMAE) — Multi-modal masked autoencoder framework
 - [MAE](https://github.com/facebookresearch/mae) — Masked Autoencoders (Kaiming He et al.)
-- [timm](https://github.com/rwightman/pytorch-image-models) — PyTorch image models
-- [BEiT](https://github.com/microsoft/unilm/tree/master/beit) — BERT Pre-Training of Image Transformers
-- [DeiT](https://github.com/facebookresearch/deit) — Data-efficient Image Transformers
 
 We thank the authors of these works for making their code publicly available.
