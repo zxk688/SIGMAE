@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-[![Paper](https://img.shields.io/badge/Paper-Neural%20Networks-0071BC.svg)](https://doi.org/10.1016/j.neunet.2026.109931) 
+[![Paper](https://img.shields.io/badge/Paper-Neural%20Networks-0071BC.svg)](https://doi.org/10.1016/j.neunet.2026.109931)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.07463-b31b1b.svg)](https://arxiv.org/abs/2603.07463)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
