@@ -1,0 +1,31 @@
+# Finetune from:
+finetune: '/root/autodl-tmp/demo/SIGMAE/output/pretrain/sigmae/checkpoint-999.pth' # Change me
+
+# Model
+model: multivit_base
+patch_size: 8
+use_mean_pooling: True
+drop_path: 0.1
+nb_classes: 10
+# Train
+epochs: 100
+opt: adamw
+blr: 0.0001  # 5e-4
+weight_decay: 0.05
+warmup_epochs: 5
+batch_size: 20
+dist_eval: True
+layer_decay: 0.65
+
+# Data
+data_path: '/root/autodl-tmp/demo/MultiMAEFloating/EuroSAT_MS' # Change me
+eval_data_path: '/path/to/eval_dataset' # Change me
+
+# Wandb logging
+log_wandb: False # Set to True to log to Weights & Biases
+wandb_project: 'sigmae-finetune-semseg'
+wandb_entity: null # Change if needed
+wandb_run_name: 'sigmae-info_dynamic'
+log_images_wandb: True
+log_images_freq: 1
+output_dir: ''

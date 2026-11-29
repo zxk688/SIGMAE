@@ -1,0 +1,63 @@
+# NYU semseg config
+
+# Finetune from:
+finetune: '' # Change me
+
+# Input tasks
+in_domains: rgb
+decoder_main_tasks: rgb # Can also be changed to rgb-depth
+use_mask_valid: False # Requires "task" mask_valid to be saved to disk
+
+# Architecture
+model: multivit_base
+patch_size: 8
+num_global_tokens: 1
+drop_path_encoder: 0.1
+output_adapter: convnext
+decoder_dim: 6144
+decoder_preds_per_patch: 16
+decoder_depth: 4
+
+# Train
+epochs: 100
+opt: adamw
+lr: 0.00001 # = 1e-4
+warmup_lr: 0.000001 # = 1e-6
+min_lr: 0.
+warmup_epochs: 1
+batch_size: 4
+input_size: 256
+layer_decay: 0.75
+
+# Augmentation
+aug_name: simple
+
+# Data info
+img1_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/train/img1"
+img2_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/train/img2"
+mask_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/train/masks"
+
+test_img1_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/test/img1"
+test_img2_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/test/img2"
+test_mask_dir: "/root/autodl-tmp/demo/MultiMAEFloating/OSCD/test/masks"
+
+num_classes: 2
+dataset_name: nyu
+dist_eval: True
+seg_reduce_zero_label: True
+eval_freq: 1
+
+# eval: True
+# resume: ''
+
+# Misc.
+find_unused_params: False
+
+# Wandb and logging
+log_wandb: False # Set to True to log to Weights & Biases
+wandb_project: 'sigmae-finetune-semseg'
+wandb_entity: null # Change if needed
+wandb_run_name: 'sigmae-info_dynamic'
+log_images_wandb: True
+log_images_freq: 1
+output_dir: ''
